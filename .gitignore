@@ -1,0 +1,12 @@
+build/
+.dart_tool/
+.packages
+.idea/
+*.iml
+.DS_Store
+android/local.properties
+.flutter-plugins-dependencies
+android/.kotlin/
+build-log*.txt
+errors.txt
+all_errors.txt
